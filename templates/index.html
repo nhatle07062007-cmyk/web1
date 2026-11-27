@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mô phỏng chuyển động Brown của các hạt bụi trong một hộp đóng kín">
+    <title>Mô phỏng chuyển động Brown | Lập trình Python nâng cao</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <p class="eyebrow">LẬP TRÌNH PYTHON NÂNG CAO</p>
+            <h1>Chuyển động Brown trong hộp kín</h1>
+            <p>Mô phỏng quỹ đạo hỗn loạn ngẫu nhiên và sự khuếch tán của các hạt bụi dưới tác động va chạm phân tử.</p>
+        </div>
+    </header>
+
+    <main class="container grid">
+        <section class="card video-card">
+            <h2>Video mô phỏng</h2>
+            <video controls playsinline preload="metadata" aria-label="Video mô phỏng chuyển động Brown của các hạt bụi trong hộp đóng kín">
+                <source src="{{ url_for('static', path='/video/brownian_motion.mp4') }}" type="video/mp4">
+                Trình duyệt của bạn không hỗ trợ thẻ video HTML5.
+            </video>
+        </section>
+
+        <aside class="card">
+            <h2>Cách quan sát</h2>
+            <ol>
+                <li><strong>Quỹ đạo ngẫu nhiên:</strong> Quan sát từng hạt di chuyển hỗn loạn theo đường gấp khúc zigzag, không thể dự đoán trước.</li>
+                <li><strong>Va chạm thành hộp:</strong> Các hạt phản xạ đàn hồi khi chạm vào biên của hộp đóng kín và đổi hướng.</li>
+                <li><strong>Hiện tượng khuếch tán:</strong> Đánh giá mức độ lan tỏa và phân bố mật độ của các hạt trong toàn bộ không gian hộp theo thời gian.</li>
+            </ol>
+        </aside>
+    </main>
+</body>
+</html>
